@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Resume Parser</title>
+
+    <link 
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <h1>AI Resume Parser</h1>
+
+    <p>
+        Upload your resume and extract details automatically
+    </p>
+
+
+    <form 
+        method="POST"
+        enctype="multipart/form-data"
+    >
+
+
+        <input
+            type="file"
+            name="resume"
+            accept=".pdf"
+            required
+        >
+
+
+        <br>
+
+
+        <button type="submit">
+            Analyze Resume
+        </button>
+
+
+    </form>
+
+
+</div>
+
+
+</body>
+
+</html>

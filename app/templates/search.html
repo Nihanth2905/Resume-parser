@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Search Resumes</title>
+
+<link 
+rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}"
+>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>Search Candidates</h1>
+
+
+<form method="POST">
+
+
+<input 
+type="text"
+name="keyword"
+placeholder="Enter skill or name"
+required
+>
+
+
+<button type="submit">
+Search
+</button>
+
+
+</form>
+
+
+
+{% if results %}
+
+
+<h2>Results</h2>
+
+
+{% for resume in results %}
+
+
+<div class="result">
+
+
+<b>Name:</b>
+{{ resume.name }}
+
+<br>
+
+
+<b>Email:</b>
+{{ resume.email }}
+
+<br>
+
+
+<b>Phone:</b>
+{{ resume.phone }}
+
+<br>
+
+
+<b>Skills:</b>
+{{ resume.skills }}
+
+<br>
+
+
+<b>Education:</b>
+{{ resume.education }}
+
+
+<hr>
+
+
+</div>
+
+
+{% endfor %}
+
+
+{% endif %}
+
+
+
+</div>
+
+
+</body>
+
+</html>
